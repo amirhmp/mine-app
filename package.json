@@ -1,0 +1,23 @@
+{
+  "name": "smart-mine-pitch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "release": "node scripts/release.js"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "git-cliff": "2.8.0",
+    "prettier": "3.4.2",
+    "vite": "5.4.11"
+  }
+}

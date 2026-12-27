@@ -1,0 +1,11 @@
+# Local: builds from source.  docker compose up -d --build
+services:
+  app:
+    build: .
+    image: smart-mine:local
+    env_file: .env
+    environment:
+      PORT: ${PORT:-3313}
+    ports:
+      - '${HOST_PORT:-8080}:${PORT:-3313}'
+    restart: unless-stopped

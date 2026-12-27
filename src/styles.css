@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;900&display=swap');
+:root{color-scheme:dark;--bg:#15100c;--card:#231b14;--tx:#f3e9dc;--mu:#b4a08a;--gold:#f2a93b;--neon:#27f5e6;--red:#ff5a4d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#35261a,var(--bg) 70%) fixed;color:var(--tx);font:15px/1.8 Vazirmatn,Tahoma,sans-serif}
+main{max-width:1100px;margin:auto;padding:calc(14px + env(safe-area-inset-top)) 14px calc(90px + env(safe-area-inset-bottom))}
+h1{font-size:clamp(20px,4vw,32px);margin:4px 0;color:var(--gold)}p{margin:4px 0;color:var(--mu)}
+.scene{position:relative;height:min(66vh,720px);min-height:340px;overflow:hidden;border-radius:14px;margin:8px 0;direction:ltr;background:linear-gradient(#3b2a1c,#17100b)}canvas{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}.chips button{font-size:12px;padding:0 10px}
+.tag em{color:var(--neon);font-style:normal}.late{animation:in .6s 2s both}.later{animation:in .6s 4s both}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+select{font:inherit;background:var(--card);color:var(--tx);border-radius:8px;max-width:46vw}
+.tag{position:absolute;left:0;top:0;direction:rtl;font-size:12px;white-space:nowrap;background:#1a120add;padding:0 8px}.tag b{color:var(--red)}
+@media(max-width:600px){.tag{font-size:10px;padding:0 4px}}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid #4a3826;border-radius:12px;padding:12px 16px}.card b{color:var(--gold)}
+.card.on{border-color:var(--neon);box-shadow:0 0 16px #27f5e644}
+.big{font-size:30px;font-weight:900}
+nav{position:fixed;bottom:0;left:0;right:0;background:#100c09ee;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+button{font:inherit;background:var(--card);color:var(--tx);border:1px solid #5a442d;border-radius:8px;padding:4px 14px;cursor:pointer}button.on{background:var(--gold);color:#1a120a;font-weight:900}button:disabled{opacity:.35}
+input{width:100%;accent-color:var(--neon)}
+svg text.tag{paint-order:stroke;stroke:#1d130b;stroke-width:5px;stroke-linejoin:round}
+.smoke{opacity:0;animation:s 3s linear infinite}@keyframes s{0%{opacity:.8}100%{transform:translate(18px,-45px);opacity:0}}
+.belt{animation:b 1s linear infinite}@keyframes b{to{stroke-dashoffset:-18}}
+.hover{animation:h 1.4s ease-in-out infinite alternate}@keyframes h{to{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
